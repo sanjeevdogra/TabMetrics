@@ -65,9 +65,5 @@ This Privacy Policy may be updated from time to time to reflect product changes,
 
 ## Contact
 
-If you want to provide a contact method for privacy questions, add an email address or GitHub profile link here before publishing.
+If you have questions about this Privacy Policy, contact us at: extensiastudio@gmail.com
 
-Example:
-
-- Email: your-email@example.com
-- GitHub: https://github.com/your-username
